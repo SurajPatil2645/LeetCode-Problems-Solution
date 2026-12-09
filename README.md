@@ -90,6 +90,7 @@ This repositary contains the solutions of solved LeetCode Problems
 | [2161-partition-array-according-to-given-pivot](https://github.com/SurajPatil2645/LeetCode-Problems-Solution/tree/main/2161-partition-array-according-to-given-pivot/) | Medium |
 | [2196-create-binary-tree-from-descriptions](https://github.com/SurajPatil2645/LeetCode-Problems-Solution/tree/main/2196-create-binary-tree-from-descriptions/) | Medium |
 | [2256-minimum-average-difference](https://github.com/SurajPatil2645/LeetCode-Problems-Solution/tree/main/2256-minimum-average-difference/) | Medium |
+| [2301-match-substring-after-replacement](https://github.com/SurajPatil2645/LeetCode-Problems-Solution/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2460-apply-operations-to-an-array](https://github.com/SurajPatil2645/LeetCode-Problems-Solution/tree/main/2460-apply-operations-to-an-array/) | Easy |
 | [2540-minimum-common-value](https://github.com/SurajPatil2645/LeetCode-Problems-Solution/tree/main/2540-minimum-common-value/) | Easy |
 | [2553-separate-the-digits-in-an-array](https://github.com/SurajPatil2645/LeetCode-Problems-Solution/tree/main/2553-separate-the-digits-in-an-array/) | Easy |
@@ -256,6 +257,7 @@ This repositary contains the solutions of solved LeetCode Problems
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/SurajPatil2645/LeetCode-Problems-Solution/tree/main/1910-remove-all-occurrences-of-a-substring/) | Medium |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/SurajPatil2645/LeetCode-Problems-Solution/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/SurajPatil2645/LeetCode-Problems-Solution/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
+| [2301-match-substring-after-replacement](https://github.com/SurajPatil2645/LeetCode-Problems-Solution/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2409-count-days-spent-together](https://github.com/SurajPatil2645/LeetCode-Problems-Solution/tree/main/2409-count-days-spent-together/) | Easy |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/SurajPatil2645/LeetCode-Problems-Solution/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/SurajPatil2645/LeetCode-Problems-Solution/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
@@ -342,6 +344,7 @@ This repositary contains the solutions of solved LeetCode Problems
 | [1674-minimum-moves-to-make-array-complementary](https://github.com/SurajPatil2645/LeetCode-Problems-Solution/tree/main/1674-minimum-moves-to-make-array-complementary/) | Medium |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/SurajPatil2645/LeetCode-Problems-Solution/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [2196-create-binary-tree-from-descriptions](https://github.com/SurajPatil2645/LeetCode-Problems-Solution/tree/main/2196-create-binary-tree-from-descriptions/) | Medium |
+| [2301-match-substring-after-replacement](https://github.com/SurajPatil2645/LeetCode-Problems-Solution/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2540-minimum-common-value](https://github.com/SurajPatil2645/LeetCode-Problems-Solution/tree/main/2540-minimum-common-value/) | Easy |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/SurajPatil2645/LeetCode-Problems-Solution/tree/main/2657-find-the-prefix-common-array-of-two-arrays/) | Medium |
 | [2784-check-if-array-is-good](https://github.com/SurajPatil2645/LeetCode-Problems-Solution/tree/main/2784-check-if-array-is-good/) | Easy |
@@ -697,6 +700,7 @@ This repositary contains the solutions of solved LeetCode Problems
 | ------- | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/SurajPatil2645/LeetCode-Problems-Solution/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0572-subtree-of-another-tree](https://github.com/SurajPatil2645/LeetCode-Problems-Solution/tree/main/0572-subtree-of-another-tree/) | Easy |
+| [2301-match-substring-after-replacement](https://github.com/SurajPatil2645/LeetCode-Problems-Solution/tree/main/2301-match-substring-after-replacement/) | Hard |
 ## Hash Function
 | Problem Name | Difficulty |
 | ------- | ------- |
